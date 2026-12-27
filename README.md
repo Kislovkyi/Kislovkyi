@@ -2,24 +2,24 @@
 
 **Illia Kyslovskyi**, full-stack developer. I build tools that do one job properly: C#, TypeScript and Python, from the database to the last pixel.
 
-<a href="https://github.com/Kislovkyi/openchair"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/openchair.png"><img src="images/openchair.webp" alt="A client books on the phone and the appointment appears in the calendar of the salon" width="100%"></picture></a>
+<a href="https://kislovkyi.github.io/openchair/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/openchair.png"><img src="images/openchair.webp" alt="Two people book the same time on their phones. One is booked, the other is asked to pick another time." width="100%"></picture></a>
 
-Two people never end up in the same chair, the database itself refuses. Next.js, PostgreSQL. [Read the code](https://github.com/Kislovkyi/openchair).
+Two people tap at the same moment, and the database lets only one of them in. Next.js, PostgreSQL. [Try it](https://kislovkyi.github.io/openchair/) or read [the code](https://github.com/Kislovkyi/openchair).
 
 <br>
 
-<a href="https://github.com/Kislovkyi/hindsight"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/hindsight.png"><img src="images/hindsight.webp" alt="A trader lost 517 USDT. A second line shows a gain of 1,429 without two habits." width="100%"></picture></a>
+<a href="https://kislovkyi.github.io/hindsight/#example"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/hindsight.png"><img src="images/hindsight.webp" alt="A trader lost 517 USDT. A second line shows a gain of 1,429 without two habits." width="100%"></picture></a>
 
 Finds the habits that cost you money, then checks whether it was just bad luck. TypeScript, React. [Try it](https://kislovkyi.github.io/hindsight/#example) or read [the code](https://github.com/Kislovkyi/hindsight).
 
 <br>
 
-<a href="https://github.com/Kislovkyi/klartext"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/klartext.png"><img src="images/klartext.webp" alt="The XML of a German invoice turns into a letter with a filled-in bank transfer" width="100%"></picture></a>
+<a href="https://kislovkyi.github.io/klartext/#example"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/klartext.png"><img src="images/klartext.webp" alt="The XML of a German invoice turns into a letter with a filled-in bank transfer" width="100%"></picture></a>
 
 Says in one sentence who wants how much by when, and recalculates every cent. C#, Blazor WebAssembly. [Try it](https://kislovkyi.github.io/klartext/#example) or read [the code](https://github.com/Kislovkyi/klartext).
 
 <br>
 
-<a href="https://github.com/Kislovkyi/bridgedays"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/bridgedays.png"><img src="images/bridgedays.webp" alt="A calendar of 2027 in which a few days off turn into long holidays" width="100%"></picture></a>
+<a href="https://kislovkyi.github.io/bridgedays/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/bridgedays.png"><img src="images/bridgedays.webp" alt="A calendar of 2027 in which a few days off turn into long holidays" width="100%"></picture></a>
 
 Finds where to put 30 days of leave so that 62 days off come out. Python, no dependencies. [Try it](https://kislovkyi.github.io/bridgedays/) or read [the code](https://github.com/Kislovkyi/bridgedays).
