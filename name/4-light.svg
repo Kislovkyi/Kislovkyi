@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 560" width="200" height="560" role="img"><title>I, a text cursor</title><style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><style>.b{animation:b 1.3s steps(1) infinite}@keyframes b{0%{opacity:1}66%{opacity:0.18}}</style>
+<g class="b" fill="#1f2328"><path d="M4 20H44Q70 20 78 42Q86 20 112 20H152V66H118Q108 66 108 80V270H48V80Q48 66 38 66H4Z" /><path d="M4 20H44Q70 20 78 42Q86 20 112 20H152V66H118Q108 66 108 80V270H48V80Q48 66 38 66H4Z" transform="matrix(1 0 0 -1 0 540)"/></g></svg>
