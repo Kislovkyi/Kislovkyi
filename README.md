@@ -1,4 +1,4 @@
-<a href="https://github.com/Kislovkyi/openchair"><picture><source media="(prefers-color-scheme: dark)" srcset="name/1-dark.svg"><img src="name/1-light.svg" alt="I" width="11.49%"></picture></a><a href="https://github.com/Kislovkyi/hindsight"><picture><source media="(prefers-color-scheme: dark)" srcset="name/2-dark.svg"><img src="name/2-light.svg" alt="L" width="25.34%"></picture></a><a href="https://github.com/Kislovkyi/klartext"><picture><source media="(prefers-color-scheme: dark)" srcset="name/3-dark.svg"><img src="name/3-light.svg" alt="L" width="24.75%"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="name/4-dark.svg"><img src="name/4-light.svg" alt="I" width="11.78%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="name/5-dark.svg"><img src="name/5-light.svg" alt="A" width="26.34%"></picture>
+<a href="https://github.com/Kislovkyi/openchair"><picture><source media="(prefers-color-scheme: dark)" srcset="name/1-dark.svg"><img src="name/1-light.svg" alt="I" width="11.49%"></picture></a><a href="https://github.com/Kislovkyi/hindsight"><picture><source media="(prefers-color-scheme: dark)" srcset="name/2-dark.svg"><img src="name/2-light.svg" alt="L" width="25.34%"></picture></a><a href="https://github.com/Kislovkyi/klartext"><picture><source media="(prefers-color-scheme: dark)" srcset="name/3-dark.svg"><img src="name/3-light.svg" alt="L" width="24.75%"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="name/4-dark.svg"><img src="name/4-light.svg" alt="I" width="11.78%"></picture><a href="https://github.com/Kislovkyi/bridgedays"><picture><source media="(prefers-color-scheme: dark)" srcset="name/5-dark.svg"><img src="name/5-light.svg" alt="A" width="26.34%"></picture></a>
 
 **Illia Kyslovskyi**, full-stack developer. I build tools that do one job properly: C#, TypeScript and Python, from the database to the last pixel.
 
@@ -20,4 +20,6 @@ Says in one sentence who wants how much by when, and recalculates every cent. C#
 
 <br>
 
-[LinkedIn](https://www.linkedin.com/in/illia-kyslovskyi/)
+<a href="https://github.com/Kislovkyi/bridgedays"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/bridgedays.png"><img src="images/bridgedays.webp" alt="A calendar of 2027 in which a few days off turn into long holidays" width="100%"></picture></a>
+
+Finds where to put 30 days of leave so that 62 days off come out. Python, no dependencies. [Try it](https://kislovkyi.github.io/bridgedays/) or read [the code](https://github.com/Kislovkyi/bridgedays).
