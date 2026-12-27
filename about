@@ -1,0 +1,4 @@
+[2mfrom the database    [0mPostgreSQL, Redis
+[2mthrough the server   [0mC#, ASP.NET Core, Node.js
+[2mto the browser       [0mTypeScript, React, Next.js
+[2mat night             [0mtrading bots in Python and MQL5
