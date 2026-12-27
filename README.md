@@ -1,6 +1,6 @@
 # I build software that has to be right
 
-Full-stack developer. C#, TypeScript and Python, from the database to the interface.
+Every project here runs in your browser, and its tests show why you can trust it.
 
 <a href="https://kislovkyi.github.io/openchair/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="cards/openchair-dark.png"><source media="(prefers-reduced-motion: reduce)" srcset="cards/openchair-light.png"><source media="(prefers-color-scheme: dark)" srcset="cards/openchair-dark.webp"><img src="cards/openchair-light.webp" alt="Two phones and the calendar of a salon. Both people book the same time, one is confirmed, the other is asked to pick another one." width="100%"></picture></a>
 
@@ -21,7 +21,7 @@ TypeScript, React, no server. [Live demo](https://kislovkyi.github.io/hindsight/
 <a href="https://kislovkyi.github.io/klartext/#example"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="cards/klartext-dark.png"><source media="(prefers-reduced-motion: reduce)" srcset="cards/klartext-light.png"><source media="(prefers-color-scheme: dark)" srcset="cards/klartext-dark.webp"><img src="cards/klartext-light.webp" alt="The XML of a German e-invoice next to the letter that klartext makes of it." width="100%"></picture></a>
 
 **[klartext](https://github.com/Kislovkyi/klartext)**<br>
-Reads German e-invoices like a letter and recalculates every cent. The tests read the 86 official sample invoices in both XML formats and compare them field by field.<br>
+Reads German e-invoices like a letter and recalculates every cent. There are two official XML formats. The tests read the 86 official samples and compare the two versions of an invoice field by field.<br>
 C#, .NET 10, Blazor WebAssembly. [Live demo](https://kislovkyi.github.io/klartext/#example)
 
 <br>
