@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 242" width="580" height="242" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 269" width="580" height="269" role="img">
 <title>whoami</title>
-<desc>Illia Kyslovskyi, full-stack developer. backend: C#, ASP.NET Core, Node.js. frontend: TypeScript, React, Next.js. data: PostgreSQL, Redis. after hours: trading bots in Python and MQL5.</desc>
+<desc>Illia Kyslovskyi, full-stack developer. backend: C#, ASP.NET Core, Node.js. frontend: TypeScript, React, Next.js. desktop: C#, .NET, WPF. data: PostgreSQL, Redis. after hours: trading bots in Python and MQL5.</desc>
 <style>
 svg{--k:#f6f7f9;--t:#1f2430;--q:#7a8292}
 @media(prefers-color-scheme:dark){svg{--k:#1a1d24;--t:#e6e9f0;--q:#848da0}}
@@ -9,21 +9,22 @@ text{font:15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation 
 .type{transform:translateX(54px);animation:type 0.75s cubic-bezier(.45,.05,.55,.95) 0.4s both}@keyframes type{from{transform:none}}
 .first{opacity:0;animation:first .25s ease-out 1.40s both}@keyframes first{from{opacity:1}}
 .wipe{transform:translateX(580px);animation:wipe .9s cubic-bezier(.3,.1,.3,1) both}@keyframes wipe{from{transform:translateX(-120px)}}
-.last{animation:last .4s ease-out 2.97s both}@keyframes last{from{opacity:0}}
-.blink{animation:blink 1.2s ease-in-out 3.37s infinite}@keyframes blink{50%{opacity:.15}}
+.last{animation:last .4s ease-out 3.13s both}@keyframes last{from{opacity:0}}
+.blink{animation:blink 1.2s ease-in-out 3.53s infinite}@keyframes blink{50%{opacity:.15}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs><linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" x2="120" y1="0" y2="0"><stop class="s" stop-opacity="0"/><stop class="s" offset="1"/></linearGradient>
-<clipPath id="box"><rect width="580" height="242" rx="10"/></clipPath></defs>
+<clipPath id="box"><rect width="580" height="269" rx="10"/></clipPath></defs>
 <g clip-path="url(#box)">
-<rect class="k" width="580" height="242"/>
+<rect class="k" width="580" height="269"/>
 <text class="q" x="24" y="38" textLength="9">$</text><text x="42" y="38" textLength="54">whoami</text>
 <g class="type"><rect class="k" x="42" y="19" width="580" height="27"/><rect class="t first" x="42" y="23" width="9" height="19" rx="1"/></g>
 <g><text class="b" x="24" y="65" textLength="144">Illia Kyslovskyi</text><text x="168" y="65" textLength="198">, full-stack developer</text><rect class="wipe" style="animation-delay:1.50s" x="0" y="45" width="700" height="27" fill="url(#edge)"/></g>
 <g><text class="q" x="24" y="106.85" textLength="63">backend</text><text x="150" y="106.85" textLength="225">C#, ASP.NET Core, Node.js</text><rect class="wipe" style="animation-delay:1.74s" x="0" y="86.85" width="700" height="27" fill="url(#edge)"/></g>
 <g><text class="q" x="24" y="133.85" textLength="72">frontend</text><text x="150" y="133.85" textLength="234">TypeScript, React, Next.js</text><rect class="wipe" style="animation-delay:1.90s" x="0" y="113.85" width="700" height="27" fill="url(#edge)"/></g>
-<g><text class="q" x="24" y="160.85" textLength="36">data</text><text x="150" y="160.85" textLength="153">PostgreSQL, Redis</text><rect class="wipe" style="animation-delay:2.06s" x="0" y="140.85" width="700" height="27" fill="url(#edge)"/></g>
-<g><text class="q" x="24" y="187.85" textLength="99">after hours</text><text x="150" y="187.85" textLength="279">trading bots in Python and MQL5</text><rect class="wipe" style="animation-delay:2.22s" x="0" y="167.85" width="700" height="27" fill="url(#edge)"/></g>
-<g class="last"><text class="q" x="24" y="214.85" textLength="9">$</text><rect class="t blink" x="42" y="199.85" width="9" height="19" rx="1"/></g>
+<g><text class="q" x="24" y="160.85" textLength="63">desktop</text><text x="150" y="160.85" textLength="117">C#, .NET, WPF</text><rect class="wipe" style="animation-delay:2.06s" x="0" y="140.85" width="700" height="27" fill="url(#edge)"/></g>
+<g><text class="q" x="24" y="187.85" textLength="36">data</text><text x="150" y="187.85" textLength="153">PostgreSQL, Redis</text><rect class="wipe" style="animation-delay:2.22s" x="0" y="167.85" width="700" height="27" fill="url(#edge)"/></g>
+<g><text class="q" x="24" y="214.85" textLength="99">after hours</text><text x="150" y="214.85" textLength="279">trading bots in Python and MQL5</text><rect class="wipe" style="animation-delay:2.38s" x="0" y="194.85" width="700" height="27" fill="url(#edge)"/></g>
+<g class="last"><text class="q" x="24" y="241.85" textLength="9">$</text><rect class="t blink" x="42" y="226.85" width="9" height="19" rx="1"/></g>
 </g>
 </svg>
